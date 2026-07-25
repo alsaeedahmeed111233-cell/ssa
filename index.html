@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>شركة الإمام لخدمات النظافة — تنظيف شامل</title>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">شركة الإمام</div>
+        <div class="tag">نظافة شاملة — منازل، مكاتب، مستشفيات ومتاجر</div>
+      </div>
+
+      <nav class="main-nav">
+        <a href="#home">الرئيسية</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#why">لماذا نحن</a>
+        <a href="#portfolio">معرض الأعمال</a>
+        <a href="#testimonials">آراء العملاء</a>
+        <a href="#team">فريق العمل</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-ghost" id="openBooking">احجز خدمة</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO with video bg -->
+  <section id="home" class="hero">
+    <video class="bg-video" autoplay muted loop playsinline>
+      <!-- فيديو عام تنظيف شامل (مفتوح للاستخدام) -->
+      <source src="https://cdn.pixabay.com/vimeo/4098379/house-cleaning-4098379.mp4?width=1280&hash=example" type="video/mp4">
+      <!-- لو لم يعمل الفيديو سيعرض الخلفية -->
+    </video>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content" data-aos="fade-up">
+      <h1>نظافة شاملة — من أول للآخر</h1>
+      <p class="lead">خدمات تنظيف منازل، فلل، شقق، مكاتب، متاجر، ومستشفيات بمعايير احترافية، وبخامات آمنة لك ولعائلتك.</p>
+
+      <div class="hero-ctas">
+        <button class="btn btn-primary" id="bookNow">احجز الآن</button>
+        <a href="#services" class="btn btn-outline">شاهد الخدمات</a>
+      </div>
+
+      <ul class="hero-features" data-aos="fade-up" data-aos-delay="150">
+        <li>فريق مدرّب &middot; أدوات حديثة</li>
+        <li>تعقيم احترافي &middot; مواد آمنة</li>
+        <li>مواعيد مرنة &middot; أسعار تنافسية</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SERVICES (طويل نص كثير) -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 data-aos="fade-right">خدماتنا التفصيلية</h2>
+      <p class="section-sub" data-aos="fade-right" data-aos-delay="80">
+        نقدم باقة متكاملة من الخدمات المصممة لتلبية جميع احتياجاتك — من التنظيف اليومي إلى عمليات التعقيم المتقدمة بعد المباني أو التشطيب.
+      </p>
+
+      <div class="services-grid" data-aos="fade-up" data-aos-delay="150">
+        <article class="service-card">
+          <h3>تنظيف منازل كامل (شاملة)</h3>
+          <p>
+            تنظيف كامل للمنزل يشمل: تنظيف الأرضيات والأسقف، إزالة الغبار من كافة الأسطح، تنظيف المطابخ بالكامل (خزائن خارجية والحوائط والأجهزة)، تنظيف الحمامات وتعقيمها، ترتيب الغرف والتخلص من الفضلات، وتنظيف النوافذ الداخلية.
+            <br><br>
+            نستخدم معدات حديثة وفرش خاصة لتصل إلى الزوايا ويعاد للمنزل مظهره ونظافته كما لو أنه جديد.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <h3>غسيل سجاد وموكيت (متخصص)</h3>
+          <p>
+            خدمة غسيل السجاد والموكيت بالبخار: إزالة البقع والزيوت والروائح، إعادة النعومة للألياف، مع معالجات مضادة للحشرات إن طلبت ذلك.
+            <br><br>
+            تتضمن الخدمة فحص الألياف وتحديد درجة الحرارة والمنتجات الملائمة حتى لا تتلف الأقمشة.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <h3>تنظيف مفروشات وكنب</h3>
+          <p>
+            تنظيف عميق لكافة أنواع المفروشات، بما في ذلك إزالة بقع المشروبات والأطعمة ومعالجات تعقيم للحد من الروائح والميكروبات.
+            <br><br>
+            نمتلك معدات محمولة جيدة للوصول إلى الكنب داخل المنزل دون نقلها، ونوفر تنظيف جاف أو بالبخار حسب المادة.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <h3>تعقيم شامل ووقائي</h3>
+          <p>
+            تعقيم احترافي للأسطح باستخدام مواد ومعقمات معتمدة طبية. مناسب للمنزل بعد المرض، للمكاتب، والطعام، كما يمكن تنفيذ خدمتك بتواتر دوري.
+            <br><br>
+            نقدم تقارير صغيرة توضح نقاط التعقيم ومناطق التركيز.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <h3>تنظيف بعد التشطيب</h3>
+          <p>
+            إزالة الغبار والدهون وبقع الطلاء، تنظيف نوافذ خارجية وداخلية، تفريش الأسطح وإزالة بقايا مواد البناء، وتجهيز المسكن للتسليم النهائي.
+            <br><br>
+            الخدمة تشمل تنظيف المفروشات إن وُجدت وإزالة الرواسب بالتعاون مع فريق البناء عند الحاجة.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <h3>تنظيف مكاتب ومتاجر ومرافق عامة</h3>
+          <p>
+            عقود تنظيف دورية للمكاتب والمتاجر، تنظيف النوافذ والزجاج الخارجي (حسب الارتفاع)، تنظيف دورات المياه وصيانة المظهر العام. خدمات مرنة تتناسب مع دوام شركتك.
+          </p>
+        </article>
+      </div>
+
+      <!-- مزيد من التفاصيل الطويلة -->
+      <div class="long-text" data-aos="fade-up" data-aos-delay="250">
+        <h4>خطواتنا أثناء كل زيارة</h4>
+        <p>
+          يتم الاتفاق مسبقاً على خطة العمل ثم حضور الفريق بالوقت المحدد. تبدأ العملية بفحص عام للمكان، توزيع المهام بين أفراد الفريق، استخدام المواد المناسبة لكل سطح، تنظيف دوري للأسطح الحساسة، ثم الفحص النهائي مع العميل. إذا كان هناك ملاحظات، يتم التعامل معها فوراً.
+        </p>
+
+        <h4>موادنا وسياسات السلامة</h4>
+        <p>
+          نحرص على اختيار منظفات ومطهرات ذات كفاءة عالية ومصرح بها من الجهات الصحية، كما نراعي تعليمات الاستخدام للحفاظ على الأسطح والأقمشة. جميع الفنيين مزوّدون بواقيات شخصية أثناء العمل، ونقدم بدائل صديقة للبيئة عند طلب العميل.
+        </p>
+
+        <h4>خدمة مرافقة ما بعد التنفيذ</h4>
+        <p>
+          بعد الانتهاء نمنح فترة متابعة قصيرة — يمكنك التواصل معنا إن لاحظت أي مشكلة، وسنرسل فريق متابعة لإصلاح أي قصور مجانيًا إن تبين وجوده نتيجة للعمل.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US (نص طويل) -->
+  <section id="why" class="section alt">
+    <div class="container">
+      <h2 data-aos="fade-left">لماذا تختارنا؟</h2>
+
+      <div class="why-grid" data-aos="fade-up" data-aos-delay="120">
+        <div class="why-item">
+          <h4>خبرة ومصداقية</h4>
+          <p>
+            سنوات من الخبرة مع آلاف العملاء السعداء. نسعى للشفافية في الأسعار وجودة التنفيذ ونراعي المواعيد بدقة.
+          </p>
+        </div>
+
+        <div class="why-item">
+          <h4>خدمات مخصصة</h4>
+          <p>
+            نجهز خطط تنظيف مخصصة لكل عميل حسب حجم المكان والمواد المستخدمة ونوفر حلول دفع مرنة والعروض الشهرية للشركات.
+          </p>
+        </div>
+
+        <div class="why-item">
+          <h4>ضمان تنظيف شامل</h4>
+          <p>
+            نعمل على نقاط التفتيش والنقاط التي يطلبها العميل، ونضمن إعادة الخدمة إن لم يكن مستوى النظافة مرضياً وفق الشروط المتفق عليها.
+          </p>
+        </div>
+
+        <div class="why-item">
+          <h4>تركيز على الصحة</h4>
+          <p>
+            نقدم دورات تدريبية للفريق حول معايير الصحة المهنية ونستخدم مطهرات فعّالة وآمنة لتعقيم المنازل والمرافق.
+          </p>
+        </div>
+      </div>
+
+      <div class="why-long" data-aos="fade-up" data-aos-delay="240">
+        <p>
+          نحن نفهم أن النظافة أكثر من مظهر — إنها صحة وراحة. لذلك نسخر أفضل العناصر والممارسات للعمل بدقة، ونعرض خطة واضحة لكل خدمة حتى يطمئن العميل إلى تفاصيل العمل، مثل نوع المنظفات، وقت التشغيل، وعدد الأفراد المشاركين.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO / GALLERY images + text طويل -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <h2 data-aos="fade-up">معرض أعمالنا</h2>
+      <p class="section-sub" data-aos="fade-up" data-aos-delay="80">نماذج من أعمالنا: منازل نظيفة، محلات مرتبة، مكاتب لامعة وسجاد بعد التنظيف.</p>
+
+      <div class="gallery-grid" data-aos="fade-up" data-aos-delay="140">
+        <!-- صور من Unsplash/Pexels (روابط مباشرة) -->
+        <figure>
+          <img src="images.jpg"تنظيف منزل">
+          <figcaption>تنظيف منازل وفلل وشركات</figcaption>
+        </figure>
+
+        <figure>
+          <img src="ddd3.jpg"غسيل سجاد">
+          <figcaption>غسيل سجاد وبخار عالي الجودة</figcaption>
+        </figure>
+
+        <figure>
+          <img src="Underground-Tank-Cleaning-Servic.webp"تنظيف مكتب">
+          <figcaption>غسيل خزانات </figcaption>
+        </figure>
+
+        <figure>
+          <img src="images (1).jpg"="تعقيم">
+          <figcaption>تنظيف مكيفات </figcaption>
+        </figure>
+      </div>
+
+      <div class="gallery-long" data-aos="fade-up" data-aos-delay="200">
+        <p>
+          في المعرض ستجد أمثلة عديدة لأنواع السطوح التي نتعامل معها: بلاط سيراميك، رخام، أردواز، أقمشة مختلفة للكنب، وسجاد بألياف طبيعية وصناعية. لكل سطح نهج مختلف للحفاظ عليه وتطويل عمره دون الإضرار.
+        </p>
+
+        <p>
+          نصائح سريعة: للحفاظ على نظافة منزلك أطول فترة، استخدم ممسحة جافة يومياً في مناطق الحركة، وتجنّب التعرض المباشر للمنظفات المركزة على الأقمشة الحساسة، واطلب جدول تنظيف دوري إن لم تتمكن من المتابعة بنفسك.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS (نص مزدحم) -->
+  <section id="testimonials" class="section alt">
+    <div class="container">
+      <h2 data-aos="fade-up">آراء العملاء</h2>
+      <div class="testimonials-grid" data-aos="fade-up" data-aos-delay="120">
+        <div class="testimonial">
+          <p>“خدمة سريعة ونتيجة ممتازة. فريق محترم والتعامل كان بشوشًا. أنصح بهم لأي شخص يبحث عن الجودة.”</p>
+          <strong>- خالد س.</strong>
+        </div>
+
+        <div class="testimonial">
+          <p>“طلبت تعقيم للمحل التجاري بعد حريق دخان خفيف، اشتغلوا بكفاءة وترتب المكان بشكل رائع، شكرًا لكم.”</p>
+          <strong>- نورة أ.</strong>
+        </div>
+
+        <div class="testimonial">
+          <p>“شركة ملتزمة بالمواعيد، وعاملة follow-up بعد الخدمة. ده فرق كبير فعلا.”</p>
+          <strong>- سامر ح.</strong>
+        </div>
+      </div>
+
+      <div class="testimonials-long" data-aos="fade-up" data-aos-delay="240">
+        <p>
+          لدينا سجل متكامل من مراجعات العملاء ونستخدم تقييماتهم لتحسين الخدمة. نطلب دائمًا تقييم من كل عميل بعد الزيارة لنضمن التحسين المستمر، ونحتفظ بسجل للطلبات المتكررة التي تساعدنا على تقديم عروض مخصصة.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM (تفاصيل نصية عن الخبرة) -->
+  <section id="team" class="section">
+   
+
+      <div class="team-long" data-aos="fade-up" data-aos-delay="220">
+        <p>
+          قبل كل مهمة نوزع خطة العمل ونتأكد من الأدوات المطلوبة ونتواصل مع العميل لتعديل أي تفاصيل مسبقًا. هذا التنظيم يوفر الوقت ويضمن نتائج أفضل.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT (نموذج + نص طويل) -->
+  <section id="contact" class="section alt">
+    <div class="container">
+      <h2 data-aos="fade-up">تواصل معنا</h2>
+      <p class="section-sub" data-aos="fade-up" data-aos-delay="80">
+        املأ النموذج بالأسفل أو اضغط زر واتساب للتواصل الفوري. نقوم بالرد خلال ساعات العمل.
+      </p>
+
+      <div class="contact-wrap" data-aos="fade-up" data-aos-delay="120">
+        <form id="contactForm" class="form-card">
+          <label>الاسم الكامل</label>
+          <input type="text" id="cf-name" placeholder="اكتب اسمك" required>
+
+          <label>رقم الهاتف</label>
+          <input type="tel" id="cf-phone" placeholder="مثال: 01000000000" required>
+
+          <label>الخدمة المطلوبة</label>
+          <select id="cf-service" required>
+            <option value="">اختر الخدمة</option>
+            <option>تنظيف منازل</option>
+            <option>غسيل سجاد</option>
+            <option>غسيل خزانات</option>
+            <option>تنظيف مكيفات</option>
+          </select>
+
+          <label>العنوان / ملاحظات</label>
+          <textarea id="cf-notes" placeholder="العنوان أو أي تفاصيل"></textarea>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-primary" id="sendWhatsInline">أرسل عبر واتساب</button>
+            <button type="submit" class="btn btn-outline">أرسل رسالة</button>
+          </div>
+        </form>
+
+        <div class="contact-info">
+          <h3>معلومات التواصل</h3>
+          <p>📞 01068501058</p>
+          <p>✉ info@cleaning.com</p>
+          <p>🕒 ساعات العمل: السبت–الخميس 8ص–8م</p>
+
+          <div class="long-contact-text">
+            <p>
+              عند الاتصال أو الإرسال عبر النموذج يرجى توضيح نوع الخدمة والمساحة التقريبية (متر/عدد الغرف) إن أمكن — يساعد ذلك على تقديم عرض سعر أدق وتحديد مدة التنفيذ المطلوبة.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 شركة الإمام لخدمات النظافة — جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING BUTTONS -->
+  <a class="float-btn whatsapp" id="whatsappFloat" href="https://wa.me/201068501058" target="_blank" title="تحدث عبر واتساب">💬</a>
+  <a class="float-btn call" href="tel:01068501058" title="اتصل الآن">📞</a>
+  <button class="float-btn top" id="backTop" title="العودة للأعلى">⬆</button>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" id="closeModal">✕</button>
+      <h3>احجز خدمتك الآن</h3>
+      <form id="bookingForm">
+        <input type="text" id="b-name" placeholder="الاسم الكامل" required>
+        <input type="tel" id="b-phone" placeholder="رقم الهاتف" required>
+        <select id="b-service" required>
+          <option value="">اختر الخدمة</option>
+          <option>تنظيف منازل</option>
+          <option>غسيل سجاد</option>
+          <option>تنظيف مفروشات</option>
+          <option>تعقيم شامل</option>
+          <option>تنظيف بعد تشطيب</option>
+        </select>
+        <textarea id="b-address" placeholder="العنوان / ملاحظات"></textarea>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" id="sendWhats">أرسل عبر واتساب</button>
+          <button type="submit" class="btn btn-outline">أرسل كرسالة</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <button class="float-btn top" id="backTop" title="الرجوع للأعلى">⬆</button>
+
+  <!-- SCRIPTS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="ss.js"></script>
+  <script> AOS.init({duration:900, once:true}); </script>
+</body>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const backTop = document.getElementById('backTop') || document.querySelector('.float-btn.top');
+
+    if (!backTop) return;
+
+    backTop.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    function toggleBackTop() {
+      if (window.scrollY > 300) {
+        backTop.style.display = 'flex';
+      } else {
+        backTop.style.display = 'none';
+      }
+    }
+
+    toggleBackTop();
+    window.addEventListener('scroll', toggleBackTop);
+  });
+</script>
+</html>
